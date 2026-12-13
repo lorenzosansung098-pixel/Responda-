@@ -1,0 +1,19 @@
+RESPONDAÍ para Android
+
+GERAR O APK (grátis, pelo GitHub)
+1. Crie um repositório em github.com e envie o conteúdo desta pasta.
+   A pasta .github é oculta. Confira se ela foi junto (.github/workflows/apk.yml).
+2. Abra a aba Actions, escolha "Gerar APK" e espere terminar.
+3. Baixe o arquivo Respondai-apk, descompacte e instale o app-debug.apk no celular.
+
+NO CELULAR
+1. Permita instalar de fonte desconhecida.
+2. Abra o Respondaí e toque nos três botões de permissão.
+   Se o Android bloquear: Configurações > Apps > Respondaí > menu (três pontos) > Permitir configurações restritas.
+3. Opcional: cole uma chave criada em aistudio.google.com e toque em Salvar.
+   Confira lá os limites do plano gratuito.
+
+USO
+- Mensagem nova: aparece uma notificação "Sugestão para ..." com Enviar, Copiar e Outra.
+  Enviar manda a mensagem na hora.
+- Dentro de uma conversa: toque em "Sugerir", escolha uma opção e envie pelo WhatsApp.
